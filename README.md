@@ -54,7 +54,7 @@ Results extracted from actual execution logs :contentReference[oaicite:4]{index=
 
 ### MCS (Weighted / Online)
 - Performs poorly in this setup  
-- Generated **1094 configurations**, most with length ~17 :contentReference[oaicite:5]{index=5}  
+- Generated **1094 configurations**, most with length ~17  
 - Configuration length is too close to query length → minimal pruning  
 - Overhead outweighs benefits  
 
