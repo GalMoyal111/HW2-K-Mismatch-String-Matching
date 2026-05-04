@@ -1,0 +1,14 @@
+
+=== Naive Algorithm Run Results ===
+Text size: 100M
+Elapsed time: 1199.38 seconds
+
+=== Tree Algo (Static Optimization) ===
+Text size: 100M
+Elapsed time: 392.999 seconds
+
+=== Weighted Algo (Online, Query-Only Preprocessing) ===
+Text size: 100M
+Elapsed time: 20641.4 seconds
+Number of configurations: 1094
+
